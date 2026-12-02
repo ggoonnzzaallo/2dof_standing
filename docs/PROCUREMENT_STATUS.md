@@ -8,14 +8,14 @@ The user reports **all Rev A robot components ordered**. The later opposed-pivot
 
 | Component | Reported status | Evidence and remaining check |
 |---|---|---|
-| PTK 7465 MG servos, two | Ordered, per user | Exact listing, price, manufacturer suffix, included horns, center screws, spline, flange and body dimensions have not been supplied. Confirm these on receipt. The CAD now uses a provisional 7465-family envelope; do not silently treat 7465W or MG-D specifications as measured non-W dimensions. |
+| PTK 7465 MG servos, two | Installed | The 1 October Amazon order from PTKservo shows two 13 g-class micro digital servos at $14.77 each, $0 shipping and $2.92 tax, for **$32.46 total**. Supplier dimensions and spline details remain unverified. |
 | E-flite EFLB5001S25, 500 mAh 1S 25C LiPo | Two ordered | User supplied a checkout image showing two units, $28.97 total with shipping. Check connector polarity and cell condition on arrival. One cell is used in the robot; the second is spare. |
 | Pololu 2810 LV Mini MOSFET Slide Switch | Two ordered, backordered | User supplied a sales-order image showing two units. One is used; one is spare. |
 | Pololu 2181 male JST-RCY lead | Two ordered, backordered | Same sales order. One is used; one is spare. The Pololu order total for both product lines was $23.44 with shipping and tax. |
-| XIAO nRF52840 Sense and remaining consumables/fasteners | Ordered, per user's overall report | Exact seller, variant, quantities and paid amounts were not supplied. Verify the board says **Sense** and has the onboard IMU; check fasteners against the received servo ears and horns. |
+| XIAO nRF52840 Sense and remaining consumables/fasteners | Ordered, per user's overall report | The 7 October DigiKey receipt confirms two standard **Sense** boards (102010469) at $15.90 each, plus two $0.25 header packs. Total was $42.59 including shipping, tax and tariff. One Sense board is installed with the headers removed. Other consumables and fastener costs are still unrecorded. |
 | MR83ZZ bearings, two; 3 × 12 mm dowel pins, two | **Proposed; not ordered** | New opposite-side pivot supports. Review the [revised CAD](../cad/README.md) and measure actual servo/horn spacing before purchase; direct candidate links are in the [BOM](../BOM.md). |
 
-The **known checkout totals** are $23.44 (Pololu) plus $28.97 (two batteries), or **$52.41**. This is not the project's total: servo, controller and remaining order costs are unknown. The original under-$100 goal cannot yet be assessed from recorded receipts. Do not publish personal details from order screenshots in this repository.
+The **known checkout totals** are $23.44 (Pololu), $28.97 (two batteries), $42.59 (DigiKey) and $32.46 (Amazon servos), or **$127.46**, including spares. The receipts cover **$79.63** of parts installed in one robot. Filament, fasteners and wiring consumables remain estimated. See the [historical cost benchmark](../BOM.md#historical-cost-benchmark) for the calculation. Do not publish personal details from order screenshots in this repository.
 
 ## Historical pre-assembly checklist
 

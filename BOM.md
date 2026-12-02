@@ -4,8 +4,8 @@ Current documented build, 7 November 2026. Parts have been assembled and operate
 
 | Component | Used in one robot | What it does | Recorded source/status |
 |---|---:|---|---|
-| PTK 7465 MG, three-wire positional servo | 2 | Drives the lower and upper joint. Internal position control, ordinary PWM commands; no position telemetry to the XIAO. | Purchased and physically operated. Exact seller and delivered price were not recorded. Same model family as the [reference robot](https://homemadegarbage.com/rl13). |
-| Seeed XIAO nRF52840 Sense, SKU 102010469 | 1 | Runs the actor and PWM. Its onboard IMU senses base motion; ADC estimates battery voltage; USB-C charger charges the cell. | Purchased and firmware uploaded. Headers removed; direct soldered wires. [Manufacturer guide](https://wiki.seeedstudio.com/XIAO_BLE/). |
+| PTK 7465 MG, three-wire positional servo | 2 | Drives the lower and upper joint. Internal position control, ordinary PWM commands; no position telemetry to the XIAO. | Purchased from PTKservo on Amazon on 1 October 2026. Two at $14.77 each before tax, **$32.46 delivered** for the installed pair. Same model family as the [reference robot](https://homemadegarbage.com/rl13). |
+| Seeed XIAO nRF52840 Sense, SKU 102010469 | 1 | Runs the actor and PWM. Its onboard IMU senses base motion; ADC estimates battery voltage; USB-C charger charges the cell. | DigiKey order confirmed: two at $15.90 each before shipping, tax and tariff. One is installed, with headers removed and wires soldered directly. [Manufacturer guide](https://wiki.seeedstudio.com/XIAO_BLE/). |
 | E-flite EFLB5001S25, 500 mAh 1S 25C LiPo, JST-RCY | 1 | Supplies the controller and both servos. | Two purchased; one spare. Recorded two-pack order: **$28.97 delivered**. [Manufacturer listing](https://www.horizonhobby.com/product/1s-3.7v-500mah-25c-li-po-battery-jst-rcy/EFLB5001S25.html). |
 | Pololu 2810 LV Mini MOSFET Slide Switch | 1 | Disconnects battery positive from the shared controller/servo bus. | Two purchased; one packaged, one spare. [Pololu documentation](https://www.pololu.com/product/2810). ON/SW pads unused. |
 | Pololu 2181 male JST-RCY lead, 10 cm | 1 | Battery mating lead: positive to Pololu VIN, negative to common ground. | Two purchased; one spare. [Product](https://www.pololu.com/product/2181). Combined switch/lead order: **$23.44 delivered**. |
@@ -19,7 +19,21 @@ Current documented build, 7 November 2026. Parts have been assembled and operate
 
 Lower servo signal is **D8 / 8**; upper is **D7 / 7**. Neither servo is supplied from XIAO 3V3 or VBUS. No external IMU, boost converter, servo-driver board or separate charger is part of this build. Capacitors/resistors were diagnostic options, not required installed parts.
 
-The confirmed order totals sum to **$52.41**, including spare items. Controller, servo and miscellaneous delivered costs are missing, so the original **under-$100 target is not a verified final total**. Prices above are historical receipts, not current offers.
+## Historical cost benchmark
+
+The four confirmed orders total **$127.46**, including spare parts and unused header packs. The portion allocated to parts installed in one robot is **$79.63**.
+
+| Installed parts covered by receipts | Allocated cost per robot |
+|---|---:|
+| E-flite battery | $14.49 |
+| Pololu switch and battery pigtail | $11.72 |
+| XIAO nRF52840 Sense | $20.97 |
+| Two PTK 7465 MG servos | $32.46 |
+| **Documented installed subtotal** | **$79.63** |
+
+The two battery and Pololu orders each supplied parts for two robots, so the allocation is half of each delivered order total. The $42.59 DigiKey order included two XIAO boards and two unused header packs. Shared shipping, tax and tariff are allocated in proportion to the merchandise subtotal, then split across the two boards. The subtotal is rounded after summing the unrounded amounts.
+
+Allow **$82.63–85.63** for one previous-build material set, including an estimated $3–6 for filament, fasteners and wiring consumables. Assembly labor, setup prints and tools are outside this material benchmark.
 
 ## Historical concept parts
 

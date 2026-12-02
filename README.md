@@ -15,4 +15,5 @@ The build uses a **XIAO nRF52840 Sense**, two **PTK 7465 MG servos**, a **500 mA
 | Print or inspect the CAD | **[Current complete STEP](cad/assembly.step)** · [Enclosure STL package](cad/electronics_pod/rev_c3_print_fit.zip) · [CAD guide](cad/README.md) |
 | Open the simulation or understand training | [Simulation guide](sim/README.md) |
 | Build or upload firmware | [Firmware setup](firmware/README.md) |
+| Follow the next hardware revision | [Rev D production pilot](docs/rev_d/README.md) |
 | Understand the project or find detailed records | [Project summary](docs/PROJECT_SUMMARY.md) · [Documentation index](docs/README.md) |

@@ -6,6 +6,7 @@
 
 | Guide | Contents |
 |---|---|
+| [Rev D production pilot](rev_d/README.md) | Design decisions, sourcing, costs and release checks for the 20-unit run |
 | [Operating instructions](OPERATING_INSTRUCTIONS.md) | Battery-only startup, stopping, charging, inactivity and Mac controls |
 | [BOM](../BOM.md) | Components, quantities, roles and purchase references |
 | [Complete wiring](../electrical/FROM_SCRATCH.md) | Current Rev C connections, including D8/D7 PWM; [phone diagram](../electrical/REV_C_PHONE_WIRING.png), [schematic PDF](../electrical/REV_C_WIRING.pdf) |

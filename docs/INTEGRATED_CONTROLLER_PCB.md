@@ -1,5 +1,7 @@
 # Future integrated robot controller PCB
 
+This note captures the original feasibility study. The active board and production plan lives with the [Rev D pilot](rev_d/README.md).
+
 Feasibility note, 3 November 2026. The user proposes replacing both the XIAO Sense and Pololu module with one inexpensive board containing all robot electronics, with the battery and two servos plugging directly into it. This expands the earlier carrier-PCB idea. It is a future iteration: no current wiring, purchase BOM, firmware or simulated mass is changed by this note. No fabrication files or supplier quote exist yet.
 
 ## Feasibility and compute requirement
